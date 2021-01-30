@@ -90,7 +90,7 @@ for key in list(d.keys()):
 f.close()
 
 
-Here, in this program, I have taken the new text file for storing sample data. And given fname = path of the text file.
+Here, in this program, I have taken the new text file for storing sample data. And given fname = path of the text file. The file is opened using the open() function in the read mode, used for loop to read each line in the field and to traverse through the words list another for loop is used to traverse through the letters in the word. the letters provided by the user and the letter encountered over iteration are equal, the letter count is incremented. The final count of occurrences of the letter is printed. Finally, the output will store in back in the file what we have created.
 
 
 
