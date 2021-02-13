@@ -10,7 +10,7 @@ Use train_test_split to create training and testing part
 Evaluate the model on test part using score and 
 classification_report(y_true, y_pred)
 
-**Solution:** Accuracy for naive Bayes in training data is 59% and test data is 39%. Here I am attaching a Screenshot of naive Bayes
+**Solution:** I have imported pandas as PD and imported GaussianNB mentioned X and Y glass then printed shape of training data and Shape of Testing data printed Accuracy of Naive Bayes GaussianNB on the training set,  Accuracy for naive Bayes in training data is 59% and test data is 39%. Here I am attaching a Screenshot of naive Bayes
 https://user-images.githubusercontent.com/77909873/107842716-48bcb180-6deb-11eb-8f24-0f34e949be91.png
  
 
@@ -22,7 +22,7 @@ Evaluate the model on test part using score and
 classification_report(y_true, y_pred)
 
 
-**Solution**: Accuracy for SVM model is 51% Here I am Attaching a screenshot of linear SVM 
+**Solution**: I have imported pandas, model_selection, import matrices and SVM accuracy fro SVM model for SVM model is 51% Here I am Attaching a screenshot of linear SVM read the glass file array will accept only the values used fit function 
 https://user-images.githubusercontent.com/77909873/107842728-625df900-6deb-11eb-8edb-2cef3bc57a9b.png
 
 Which algorithm you got better accuracy? Can you justify why?
