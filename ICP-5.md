@@ -85,4 +85,8 @@ RMSE is:
  0.04760349997900652
 
 
+Conclusion: By using topmost correlated features R^2 error was reduced from 0.10 to 0.79 and RMSE error also reduced from 0.203 t0 0.047
+
+In this lesson, I learned about regressions, Converting a string to int and Finding the correlation
+
 
