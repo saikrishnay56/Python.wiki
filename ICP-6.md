@@ -38,3 +38,5 @@ score = metrics.silhouette_score(x_pca, y_cluster_kmeans)
 print('Silhouette score after applying PCA',score)
 
 Silhouette score after applying PCA 0.3203830388146314
+
+
