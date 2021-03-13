@@ -2,12 +2,7 @@
 a.Add more Dense layers to the existing code and check how the accuracy changes.
 
 Solution: I have imported pandas, sequential from keras.models after that from Keras.layers imported Dense and Activation and imported warnings
-from dataset imported train_test_split from sklearn.model after that read dataset from diabetes.csv and printed data set. Taken text size as 0.52 and random state as 78. Created a model with Dense, Input_dim, Activation taking dense as a different values
-
-
-
-
-
+from dataset imported train_test_split from sklearn.model
 
 import pandas
 from keras.models import Sequential
@@ -18,11 +13,24 @@ warnings.filterwarnings('ignore')
 # load dataset
 from sklearn.model_selection import train_test_split
 import pandas as pd
+
+
+After that read dataset from diabetes.csv and printed data set. Taken text size as 0.52 and random state as 78. 
+
+dataset = pd.read_csv("diabetes.csv", header=None).values
+# print(dataset)
+import numpy as np
+X_train, X_test, Y_train, Y_test = train_test_split(dataset[:,0:8], dataset[:,8],test_size=0.52, random_state=78)
 dataset = pd.read_csv("diabetes.csv", header=None).values
 # print(dataset)
 import numpy as np
 X_train, X_test, Y_train, Y_test = train_test_split(dataset[:,0:8], dataset[:,8],
                                                     test_size=0.52, random_state=78)
+
+
+
+Created a model with Dense, Input_dim, Activation taking dense as a different values
+
 np.random.seed(155)
 my_first_nn = Sequential() # create model
 my_first_nn.add(Dense(20, input_dim=8, activation='relu')) # hidden layer
