@@ -29,7 +29,7 @@ X_train, X_test, Y_train, Y_test = train_test_split(dataset[:,0:8], dataset[:,8]
 
 
 
-Created a model with Dense, Input_dim, Activation taking dense as a different values
+Created a model with Dense, Input_dim, Activation taking dense as different values, Added layers and done compilation and printed accuracy
 
 np.random.seed(155)
 my_first_nn = Sequential() # create model
@@ -106,7 +106,7 @@ X_test = sc.transform(X_test)
 
 
 
-after that created a model using Dense, input dimension and activation 
+after that created a model using Dense, input dimension and activation, Added layers and done compilation and printed accuracy 
 
 my_first_nn = Sequential() # create model
 my_first_nn.add(Dense(8, input_dim=30, activation='relu')) # hidden layer
