@@ -56,15 +56,16 @@ sc = StandardScaler()
 
 
 Solution:
- I have imported pandas, sequential from keras.models after that from Keras.layers imported Dense and Activation and imported seaborn as sns. In the next step loaded dataset read Breas canser.csv file printed dataset. classes = ['Benign', 'Malignant'], in the next step Encoded categorical data from sklearn.preprocessing import LabelEncoder labelencoder_X_1 = LabelEncoder() y = labelencoder_X_1.fit_transform(y)and printed the y value. after that from sklearn.model_selection imported train_test_split in the values mentioned text size as 0.52 and random state as 0. from sklearn.preprocessing imported  StandardScaler tahen sc as = StandardScaler() and X_train and X_test as X_train = sc.fit_transform(X_train), X_test = sc.transform(X_test), after that created a model using Dense, input dimension and activation 
-
-
+ I have imported pandas, sequential from keras.models after that from Keras.layers imported Dense and Activation and imported seaborn as sns. 
 
 import pandas
 from keras.models import Sequential
 from keras.layers.core import Dense, Activation
 import seaborn as sns
 import matplotlib.pyplot as plt
+
+
+In the next step loaded dataset read Breas canser.csv file printed dataset. classes = ['Benign', 'Malignant'], 
 
 # load dataset
 import pandas as pd
@@ -76,11 +77,24 @@ classes = ['Benign', 'Malignant']
 X = dataset.iloc[:, 2:32].values
 y = dataset.iloc[:, 1].values
 
+
+In the next step Encoded categorical data from sklearn.preprocessing import LabelEncoder labelencoder_X_1 = LabelEncoder() y = labelencoder_X_1.fit_transform(y)and printed the y value.
+
+
 # Encoding categorical data
 from sklearn.preprocessing import LabelEncoder
 labelencoder_X_1 = LabelEncoder()
 y = labelencoder_X_1.fit_transform(y)
 print(y)
+
+
+After that from sklearn.model_selection imported train_test_split in the values mentioned text size as 0.52 and random state as 0. 
+
+from sklearn.model_selection import train_test_split
+X_train, X_test, y_train, y_test = train_test_split(X, y, test_size = 0.52, random_state = 0)
+
+
+From sklearn.preprocessing imported  StandardScaler tahen sc as = StandardScaler() and X_train and X_test as X_train = sc.fit_transform(X_train), X_test = sc.transform(X_test), 
 
 from sklearn.model_selection import train_test_split
 X_train, X_test, y_train, y_test = train_test_split(X, y, test_size = 0.52, random_state = 0)
@@ -89,6 +103,10 @@ from sklearn.preprocessing import StandardScaler
 sc = StandardScaler()
 X_train = sc.fit_transform(X_train)
 X_test = sc.transform(X_test)
+
+
+
+after that created a model using Dense, input dimension and activation 
 
 my_first_nn = Sequential() # create model
 my_first_nn.add(Dense(8, input_dim=30, activation='relu')) # hidden layer
