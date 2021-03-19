@@ -122,7 +122,7 @@ plt.ylabel('accuracy')
 plt.xlabel('epoch')
 plt.legend(['train', 'test'], loc='upper left')
 plt.show()
-![](https://user-images.githubusercontent.com/77909873/111839468-d4f95180-8920-11eb-9162-291cde31c041.png)
+(https://user-images.githubusercontent.com/77909873/111839468-d4f95180-8920-11eb-9162-291cde31c041.png)
 
 summarize history for loss
 plt.plot(history.history['loss'])
