@@ -149,7 +149,7 @@ After that Evaluated result on test data
 [test_loss, test_acc] = model.evaluate(test_data, test_labels_one_hot)
 print("Evaluation result on Test Data : Loss = {}, accuracy = {}".format(test_loss, test_acc))
 ```
-((https://user-images.githubusercontent.com/77909873/111840558-995f8700-8922-11eb-848e-a6aab7af7e83.png))
+![]((https://user-images.githubusercontent.com/77909873/111840558-995f8700-8922-11eb-848e-a6aab7af7e83.png))
 Loss and Accuracy data plot:
 Evaluation result on Test Data : Loss = 0.17955373227596283, accuracy = 0.9631999731063843
 
