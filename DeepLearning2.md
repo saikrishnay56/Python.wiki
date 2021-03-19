@@ -113,26 +113,49 @@ Evaluated result on test data
 print("Evaluation result on Test Data : Loss = {}, accuracy = {}".format(test_loss, test_acc))
 
 ```
-loss and accuracy data 
+loss and accuracy data ploted
 ```
 plt.plot(history.history['accuracy'])
 plt.plot(history.history['val_accuracy'])
 plt.title('model accuracy')
 plt.ylabel('accuracy')
 plt.xlabel('epoch')
-plt.legend(['train', 'test'], loc='upper left')
-plt.show()
-(https://user-images.githubusercontent.com/77909873/111839468-d4f95180-8920-11eb-9162-291cde31c041.png)
 
-summarize history for loss
-plt.plot(history.history['loss'])
-plt.plot(history.history['val_loss'])
-plt.title('model loss')
 plt.ylabel('loss')
 plt.xlabel('epoch')
 plt.legend(['train', 'test'], loc='upper left')
 plt.show()
 ```
+Evaluation result on Test Data : Loss = 0.13150960206985474, accuracy = 0.9772999882698059
+
+### Run the same code without scaling the images and check the performance?
+
+Solution: Imported all the libraries, after that Imported test and train data from MNIST, Removed Scaling, Processed the data and built the model, Modified the model.
+```
+from keras.models import Sequential
+from keras.datasets import mnist
+import numpy as np
+import matplotlib.pyplot as plt
+from keras.layers import Dense
+from keras.utils import to_categorical
+model.add(Dense(512, activation='relu', input_shape=(dimData,)))
+model.add(Dense(512, activation='relu'))
+model.add(Dense(512, activation='tanh'))
+model.add(Dense(10, activation='sigmoid'))
+model.add(Dense(10, activation='softmax'))
+```
+After that Evaluated result on test data
+```
+[test_loss, test_acc] = model.evaluate(test_data, test_labels_one_hot)
+print("Evaluation result on Test Data : Loss = {}, accuracy = {}".format(test_loss, test_acc))
+```
+(https://user-images.githubusercontent.com/77909873/111840558-995f8700-8922-11eb-848e-a6aab7af7e83.png)
+Loss and Accuracy data plot:
+Evaluation result on Test Data : Loss = 0.17955373227596283, accuracy = 0.9631999731063843
+
+          
+          
+
 
 
 
