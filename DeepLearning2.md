@@ -1,0 +1,142 @@
+### Plot the loss and accuracy for both training data and validation data using the history object in the source code.
+
+Solution:  
+
+Here I have imported all the required libraries such as NumPy, matplotlib.pyplot and Dense 
+```
+import numpy as np
+import matplotlib.pyplot as plt
+from keras.layers import Dense
+```
+I have plotted the image in grey colour and plot the title as ground truth 
+
+```
+plt.imshow(train_images[0,:,:],cmap='gray')
+plt.title('Ground Truth : {}'.format(train_labels[0]))
+plt.show()
+```
+converted the value to float  and scaled the data between the values 0 and 1
+```
+train_data = train_data.astype('float')
+test_data = test_data.astype('float')
+#scale data
+train_data /=255.0
+test_data /=255.0
+```
+created the network with relu and softmax models with dense 512 and 10, Printed the value of loss and accuracy 
+```
+model = Sequential()
+model.add(Dense(512, activation='relu', input_shape=(dimData,)))
+model.add(Dense(512, activation='relu'))
+model.add(Dense(10, activation='softmax'))
+```
+summarized  history for accuracy in loc as upper left 
+
+```
+plt.title('model accuracy')
+plt.ylabel('accuracy')
+plt.xlabel('epoch')
+plt.legend(['train', 'test'], loc='upper left')
+plt.show()
+```
+after that summarized history for loss 
+```
+plt.plot(history.history['loss'])
+plt.plot(history.history['val_loss'])
+plt.title('model loss')
+plt.ylabel('loss')
+plt.xlabel('epoch')
+plt.legend(['train', 'test'], loc='upper left')
+plt.show()
+```
+### Evaluation result on Test Data : Loss = 0.09807536751031876, accuracy = 0.9732000231742859
+
+### Plot one of the images in the test data, and then do inferencing to check what is the prediction of the model on that single image.
+
+Solution: Imported all the libraries np as numypy and plt as matplotlib.pyplot, Imported test and train data from MNIST.
+
+```
+import numpy as np
+import matplotlib.pyplot as plt
+```
+Displayed the first image in the training data and after that plotted train image, colour as blues 
+```
+plt.imshow(train_images[0,:,:],cmap='Blues')
+plt.title('Ground Truth : {}'.format(train_labels[0]))
+plt.show()
+```
+Converted each image of shape 28*28 to 784 dimensional which will be fed to the network as a single feature
+```
+dimData = np.prod(train_images.shape[1:])
+train_data = train_images.reshape(train_images.shape[0],dimData)
+test_data = test_images.reshape(test_images.shape[0],dimData)
+```
+convert data to float and scale values between 0 and 1, scale data train data and test data
+```
+train_data = train_data.astype('float')
+test_data = test_data.astype('float')
+#scale data
+train_data /=255.0
+test_data /=255.0
+```
+created the network with relu and softmax models with dense 512 and 10, Printed the value of loss and accuracy 
+```
+model.add(Dense(512, activation='relu', input_shape=(dimData,)))
+model.add(Dense(512, activation='relu'))
+model.add(Dense(10, activation='softmax'))
+```
+Evaluated result on test data.
+```
+[test_loss, test_acc] = model.evaluate(test_data, test_labels_one_hot)
+print("Evaluation result on Test Data : Loss = {}, accuracy = {}".format(test_loss, test_acc))
+```
+Predicted the unknown data
+```
+pred = model.predict(test_data[image_index].reshape(1,784))
+print("Predicted digit:",pred.argmax())
+```
+
+Evaluation result on Test Data : Loss = 0.07812029868364334, accuracy = 0.9793999791145325
+
+
+### We had used 2 hidden layers and Relu activation. Try to change the number of hidden layer and the activation to tanh or sigmoid and see what happens.
+
+Solution: Imported all the libraries such as mnist, np as numpy
+```
+from keras.models import Sequential
+from keras.datasets import mnist
+import numpy as np
+ ```
+Evaluated result on test data
+```
+[test_loss, test_acc] = model.evaluate(test_data, test_labels_one_hot)
+print("Evaluation result on Test Data : Loss = {}, accuracy = {}".format(test_loss, test_acc))
+
+```
+loss and accuracy data 
+```
+plt.plot(history.history['accuracy'])
+plt.plot(history.history['val_accuracy'])
+plt.title('model accuracy')
+plt.ylabel('accuracy')
+plt.xlabel('epoch')
+plt.legend(['train', 'test'], loc='upper left')
+plt.show()
+![](https://user-images.githubusercontent.com/77909873/111839468-d4f95180-8920-11eb-9162-291cde31c041.png)
+
+summarize history for loss
+plt.plot(history.history['loss'])
+plt.plot(history.history['val_loss'])
+plt.title('model loss')
+plt.ylabel('loss')
+plt.xlabel('epoch')
+plt.legend(['train', 'test'], loc='upper left')
+plt.show()
+```
+
+
+
+
+
+
+
