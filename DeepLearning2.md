@@ -100,6 +100,7 @@ Predicted the unknown data
 pred = model.predict(test_data[image_index].reshape(1,784))
 print("Predicted digit:",pred.argmax())
 ```
+![](https://user-images.githubusercontent.com/77909873/111841950-c1e88080-8924-11eb-9954-d9e38b0e8721.png)
 
 Evaluation result on Test Data : Loss = 0.07812029868364334, accuracy = 0.9793999791145325
 
