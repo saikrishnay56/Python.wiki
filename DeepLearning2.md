@@ -133,6 +133,8 @@ plt.xlabel('epoch')
 plt.legend(['train', 'test'], loc='upper left')
 plt.show()
 ```
+Loss and Accuracy data plot:
+
 ![](https://user-images.githubusercontent.com/77909873/111842270-2dcae900-8925-11eb-8336-8dcdc2cda927.png) 
 ![](https://user-images.githubusercontent.com/77909873/111842271-2dcae900-8925-11eb-9d01-c47edf70c11c.png)
 
