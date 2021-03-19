@@ -126,6 +126,8 @@ plt.xlabel('epoch')
 plt.legend(['train', 'test'], loc='upper left')
 plt.show()
 ```
+(https://user-images.githubusercontent.com/77909873/111841181-91541700-8923-11eb-9b9a-595859bff9fe.png)
+
 Evaluation result on Test Data : Loss = 0.13150960206985474, accuracy = 0.9772999882698059
 
 ### Run the same code without scaling the images and check the performance?
