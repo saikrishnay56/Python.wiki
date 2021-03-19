@@ -1,3 +1,4 @@
+### Question 1
 ### Plot the loss and accuracy for both training data and validation data using the history object in the source code.
 
 Solution:  
@@ -51,6 +52,8 @@ plt.show()
 ```
 ### Evaluation result on Test Data : Loss = 0.09807536751031876, accuracy = 0.9732000231742859
 
+
+### Question 2
 ### Plot one of the images in the test data, and then do inferencing to check what is the prediction of the model on that single image.
 
 Solution: Imported all the libraries np as numypy and plt as matplotlib.pyplot, Imported test and train data from MNIST.
@@ -98,6 +101,7 @@ print("Predicted digit:",pred.argmax())
 
 Evaluation result on Test Data : Loss = 0.07812029868364334, accuracy = 0.9793999791145325
 
+### Question 3
 
 ### We had used 2 hidden layers and Relu activation. Try to change the number of hidden layer and the activation to tanh or sigmoid and see what happens.
 
@@ -130,6 +134,7 @@ plt.show()
 
 Evaluation result on Test Data : Loss = 0.13150960206985474, accuracy = 0.9772999882698059
 
+### Question 4
 ### Run the same code without scaling the images and check the performance?
 
 Solution: Imported all the libraries, after that Imported test and train data from MNIST, Removed Scaling, Processed the data and built the model, Modified the model.
