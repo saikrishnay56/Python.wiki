@@ -51,6 +51,7 @@ plt.legend(['train', 'test'], loc='upper left')
 plt.show()
 ```
 ![](https://user-images.githubusercontent.com/77909873/111841643-4e467380-8924-11eb-8680-d46d7ce4fe88.png)
+![](https://user-images.githubusercontent.com/77909873/111841795-877ee380-8924-11eb-91bc-8cbe6c08cd99.png)
 ### Evaluation result on Test Data : Loss = 0.09807536751031876, accuracy = 0.9732000231742859
 
 
