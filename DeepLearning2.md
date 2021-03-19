@@ -133,7 +133,8 @@ plt.xlabel('epoch')
 plt.legend(['train', 'test'], loc='upper left')
 plt.show()
 ```
-![](https://user-images.githubusercontent.com/77909873/111841181-91541700-8923-11eb-9b9a-595859bff9fe.png)
+![](https://user-images.githubusercontent.com/77909873/111842270-2dcae900-8925-11eb-8336-8dcdc2cda927.png) 
+![](https://user-images.githubusercontent.com/77909873/111842271-2dcae900-8925-11eb-9d01-c47edf70c11c.png)
 
 Evaluation result on Test Data : Loss = 0.13150960206985474, accuracy = 0.9772999882698059
 
