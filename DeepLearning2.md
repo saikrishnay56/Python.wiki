@@ -171,6 +171,7 @@ print("Evaluation result on Test Data : Loss = {}, accuracy = {}".format(test_lo
 
 Evaluation result on Test Data : Loss = 0.17955373227596283, accuracy = 0.9631999731063843
 
+
           
           
 
