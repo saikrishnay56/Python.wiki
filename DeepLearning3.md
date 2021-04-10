@@ -13,9 +13,10 @@ from sklearn.model_selection import train_test_split
 
 I have imported all the libraries which i need here, some of them are pandas as pd, imported layers from keras, from sklearn import preprocessing, from sklearn.model_selection import train_test_split.
 
+```
 df = pd.read_csv('/imdb_master.csv',encoding='latin-1')
 print(df.head())
-
+```
 read csv file from imdb_master.csv and after that printed 
 
 
