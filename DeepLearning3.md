@@ -1,6 +1,6 @@
-1.In the code provided, there are three mistake which stop the code to get run successfully; find those mistakes and explain why they need to be corrected to be able to get the code run
+# 1.In the code provided, there are three mistake which stop the code to get run successfully; find those mistakes and explain why they need to be corrected to be able to get the code run
 
-Solution: There are not many but few corrections in the code in order to make it up and running. Firstly, after uploading the CSV file, I corrected the path for the file in pd.read_csv. Secondly, the dense layer needs input_dim, the no of words in the tokenizer is 2000 so I set the input_dim to 2000. Classification is already sigmoid. Lastly, evaluated the test and printed it.
+# Solution: There are not many but few corrections in the code in order to make it up and running. Firstly, after uploading the CSV file, I corrected the path for the file in pd.read_csv. Secondly, the dense layer needs input_dim, the no of words in the tokenizer is 2000 so I set the input_dim to 2000. Classification is already sigmoid. Lastly, evaluated the test and printed it.
 
 ```
 from keras.models import Sequential
@@ -44,8 +44,8 @@ Taken model as Sequential, layers AS Dense300,input_dim= 2000, activation='relu 
 
 
 
-2.Add embedding layer to the model, did you experience any improvement?
-Solution: Firstly, imported the necessary libraries for embedding and flatten from Keras. To ensure, that all sequences in a list have the same length, imported and used pad_sequences from Keras. preprocessing. Used max_review_len variable (splits and checks max length) and inputted as a parameter to pad_sequences. Vocab_size is the length of maxed common number plus one and also used as input_dim for the dense parameter. Added embedded layer for model and evaluated, printed it. 
+# 2.Add embedding layer to the model, did you experience any improvement?
+# Solution: Firstly, imported the necessary libraries for embedding and flatten from Keras. To ensure, that all sequences in a list have the same length, imported and used pad_sequences from Keras. preprocessing. Used max_review_len variable (splits and checks max length) and inputted as a parameter to pad_sequences. Vocab_size is the length of maxed common number plus one and also used as input_dim for the dense parameter. Added embedded layer for model and evaluated, printed it. 
 
 Here same as it is with the first program But added embedding layer, The changes are Accuracy for the training data keep on increasing, where loss keeps on decreasing
 ```
@@ -94,12 +94,14 @@ test_loss, test_acc = model.evaluate(X_test, y_test)
 print(test_acc)
 ```
 
-3. Apply the code on 20_newsgroup data set we worked in the previous classes
-from sklearn.datasets import fetch_20newsgroups
-newsgroups_train = fetch_20newsgroups(subset='train', shuffle=True, categories=categories,)
+# 3. Apply the code on 20_newsgroup data set we worked in the previous classes
+# from sklearn.datasets import fetch_20newsgroups
+# newsgroups_train = fetch_20newsgroups(subset='train', shuffle=True, categories=categories,)
 
 
-Solution: 
+# Solution: 
+
+
 ```
 from keras.models import Sequential
 from keras import layers
