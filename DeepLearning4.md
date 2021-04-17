@@ -21,7 +21,7 @@
 
 Did the performance change?
 
-# Solution: Yes, the performance improved and the accuracy of the model is 41.62%. Below are the screenshots explaining the details of the sourcecode and the output. Here I've used 2 epochs.
+# Solution: Yes, the performance improved and the accuracy of the model is 77.75%. Below are the screenshots explaining the details of the source code and the output. Here I've used 25 epochs.
 
 
 
