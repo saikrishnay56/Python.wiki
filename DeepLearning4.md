@@ -51,3 +51,8 @@ Solution:
 ![](https://user-images.githubusercontent.com/77909873/115099406-38dc5d80-9f53-11eb-98b8-c47aa4b02651.png)
 
 
+
+Output:
+![](https://user-images.githubusercontent.com/77909873/115099499-e18abd00-9f53-11eb-930d-dfb0fec52d3b.png)
+
+
