@@ -81,3 +81,13 @@ Output:
 ![](https://user-images.githubusercontent.com/77909873/115099504-e2bbea00-9f53-11eb-931d-fff0b11f59fe.png)
 
 
+Accuracy: ![](https://user-images.githubusercontent.com/77909873/115099964-13515300-9f57-11eb-930f-66184ada2e63.png)
+
+
+
+
+
+
+Loss: ![](https://user-images.githubusercontent.com/77909873/115099973-1d735180-9f57-11eb-97f0-010c4fdcb15a.png)
+
+
