@@ -1,4 +1,4 @@
-1. Follow the instruction below and then report how the performance changed.(apply all at once)
+# 1. Follow the instruction below and then report how the performance changed.(apply all at once)
 •	Convolutional input layer, 32 feature maps with a size of 3×3 and a rectifier activation function.
 •	Dropout layer at 20%.
 •	Convolutional layer, 32 feature maps with a size of 3×3 and a rectifier activation function.
@@ -87,9 +87,9 @@ Solution: Yes, the performance improved and the accuracy of the model is 41.62%.
 
 
 
-2. Predict the first 4 images of the test data using the above model. Then, compare with the actual label for those 4 images to check whether or not the model has predicted correctly.
+# 2. Predict the first 4 images of the test data using the above model. Then, compare with the actual label for those 4 images to check whether or not the model has predicted correctly.
 
-Solution: 
+# Solution: 
 
 ![](https://user-images.githubusercontent.com/77909873/115099404-37ab3080-9f53-11eb-8a08-71df83138c14.png)
 
@@ -147,13 +147,13 @@ Output:
 
 
 
-3. Visualize Loss and Accuracy using the history object
+# 3. Visualize Loss and Accuracy using the history object
 
 
 
 
 
-Accuracy:
+# Accuracy:
 
 
 
@@ -164,7 +164,7 @@ Accuracy:
 
 
 
-Loss: 
+# Loss: 
 
 
 
