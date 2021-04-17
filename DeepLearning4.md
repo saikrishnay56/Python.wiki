@@ -34,7 +34,20 @@ Solution: Yes, the performance improved and the accuracy of the model is 41.62%.
 Solution: 
 
 ![](https://user-images.githubusercontent.com/77909873/115099404-37ab3080-9f53-11eb-8a08-71df83138c14.png)
+
+
+
+
+
+
+
 ![](https://user-images.githubusercontent.com/77909873/115099405-3843c700-9f53-11eb-94a9-931f05e56a5d.png)
+
+
+
+
+
+
 ![](https://user-images.githubusercontent.com/77909873/115099406-38dc5d80-9f53-11eb-98b8-c47aa4b02651.png)
 
 
