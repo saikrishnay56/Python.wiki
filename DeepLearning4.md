@@ -29,7 +29,6 @@ Solution: Yes, the performance improved and the accuracy of the model is 41.62%.
 
 
 2. Predict the first 4 images of the test data using the above model. Then, compare with the actual label for those 4 images to check whether or not the model has predicted correctly.
-3. Visualize Loss and Accuracy using the history object
 
 Solution: 
 
@@ -83,6 +82,13 @@ Output:
 
 
 
+
+
+
+
+
+
+3. Visualize Loss and Accuracy using the history object
 
 
 
