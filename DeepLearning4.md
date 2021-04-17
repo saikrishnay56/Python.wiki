@@ -56,3 +56,28 @@ Output:
 ![](https://user-images.githubusercontent.com/77909873/115099499-e18abd00-9f53-11eb-930d-dfb0fec52d3b.png)
 
 
+
+
+![](https://user-images.githubusercontent.com/77909873/115099501-e2235380-9f53-11eb-89ea-a122bcf00f6b.png)
+
+
+
+
+
+
+
+![](https://user-images.githubusercontent.com/77909873/115099502-e2235380-9f53-11eb-9aa2-f122bcaab44b.png)
+
+
+
+
+
+![](https://user-images.githubusercontent.com/77909873/115099503-e2235380-9f53-11eb-804f-bb610ea78faa.png)
+
+
+
+
+
+![](https://user-images.githubusercontent.com/77909873/115099504-e2bbea00-9f53-11eb-931d-fff0b11f59fe.png)
+
+
