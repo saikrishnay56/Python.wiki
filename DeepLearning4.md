@@ -211,6 +211,8 @@ Did the performance change?
 
 
 
-# Conclusion: I learnt a lot from this ICP, program 2 was challenging for me to understand. Overall, I got a very good understanding of the CNN model and how the accuracy can be improved.
+# Conclusion: 
+
+I learnt a lot from this ICP, program 2 was challenging for me to understand. Overall, I got a very good understanding of the CNN model and how the accuracy can be improved.
 
 
