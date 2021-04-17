@@ -103,6 +103,22 @@ Output:
 
 
 
+![](https://user-images.githubusercontent.com/77909873/115102437-68e22b80-9f68-11eb-9276-42cada6a2b92.PNG)
+
+
+
+
+
+
+
+
+![](https://user-images.githubusercontent.com/77909873/115102438-68e22b80-9f68-11eb-8a5b-1a91c1f8a3a0.PNG)
+
+
+
+
+
+
 # 2. Predict the first 4 images of the test data using the above model. Then, compare with the actual label for those 4 images to check whether or not the model has predicted correctly.
 
 # Solution: 
