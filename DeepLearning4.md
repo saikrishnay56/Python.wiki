@@ -109,3 +109,11 @@ Loss:
 ![](https://user-images.githubusercontent.com/77909873/115099973-1d735180-9f57-11eb-97f0-010c4fdcb15a.png)
 
 
+
+
+
+
+
+Conclusion: I learnt a lot from this ICP, program 2 was challenging for me to understand. Overall, I got a very good understanding of the CNN model and how the accuracy can be improved.
+
+
