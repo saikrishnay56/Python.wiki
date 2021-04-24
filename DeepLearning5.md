@@ -1,7 +1,6 @@
 # 1.Save the model and use the saved model to predict on new text data (ex, “A lot of good things are happening. We are respected again throughout the world, and that's a great thing.@realDonaldTrump”)
 
-Solution:
-
+Solution: We saved the model to the plate, stacked design, and the dataset, made an expectation dependent on the model, and saw if the information is negative, positive, or unbiased. The following are the screen captures clarifying the source code.
 
 
 ![](https://user-images.githubusercontent.com/77909873/115946299-f62ffd80-a4dd-11eb-8000-67567767944c.PNG)
@@ -77,7 +76,7 @@ Solution:
 
 # 2.Apply GridSearchCV on the source code provided in the class
 
-Solution:
+Solution: We applied GridSearchCV on the given source code and we got the outcome as Best: 0.684171 The following are the screen captures clarifying something very similar.
 
 
 
@@ -138,7 +137,7 @@ Solution:
 
 # 3.Apply the code on spam data set available in the source code (text classification on the spam.csv data set)
 
-Solution:
+Solution: In this program we changed the dataset to spam information where we got the Best:0.980445. The following are the screen captures clarifying something similar.
 
 
 
