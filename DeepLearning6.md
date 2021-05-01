@@ -12,8 +12,6 @@
 
 
 
-![](https://user-images.githubusercontent.com/77909873/116769231-2d5f5b00-aa58-11eb-9ad0-ba4d91096694.PNG)
-
 
 
 
