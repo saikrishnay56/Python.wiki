@@ -1,5 +1,11 @@
 # 1. Add one more hidden layer to autoencoder
-# Solution:
+
+
+
+Solution: Here, I've added a secret layer that helps in diminishing misfortunes from the given source code. The misfortunes decline from 0.697 to 0.2856
+
+
+
 
 ![](https://user-images.githubusercontent.com/77909873/116769230-2d5f5b00-aa58-11eb-9540-da99e70851d0.PNG)
 
@@ -31,7 +37,7 @@ Output:
 # 2. Do the prediction on the test data and then visualize one of the reconstructed version of that test data. Also, visualize the same test data before reconstruction using Matplotlib
 
 
-# Solution:
+Solution:  Made an encoder and decoder model for the expectation on the test information and afterward plotted the pictures from the fashion_mnist information where we got a yield from the decoder model which is compacted.
 
 ![](https://user-images.githubusercontent.com/77909873/116769297-a52d8580-aa58-11eb-8846-183c1e0ae329.PNG)
 
@@ -78,7 +84,8 @@ Output:
 
 
 # 3. Repeat question 2 on the denoisening autoencoder
-# Solution:
+
+Solution: We are adding a secret layer to the denoising source code and afterward made and encoder and decoder model for the forecast and plotted reproduced denoised pictures.
 
 
 
@@ -125,7 +132,8 @@ Output:
 
 
 # 4. plot loss and accuracy using the history object
-# Solution:
+
+Solution: Here same as it is with program 3. But, made  Plots for the model accuracy and model loss for the first 10 epochs.
 
 
 ![](https://user-images.githubusercontent.com/77909873/116769435-bc20a780-aa59-11eb-99bf-dacd5dfb8d9f.PNG)
