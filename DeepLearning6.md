@@ -1,5 +1,5 @@
-1. Add one more hidden layer to autoencoder
-Solution:
+# 1. Add one more hidden layer to autoencoder
+# Solution:
 
 ![](https://user-images.githubusercontent.com/77909873/116769230-2d5f5b00-aa58-11eb-9540-da99e70851d0.PNG)
 
@@ -30,10 +30,10 @@ Output:
 
 
 
-2. Do the prediction on the test data and then visualize one of the reconstructed version of that test data. Also, visualize the same test data before reconstruction using Matplotlib
+# 2. Do the prediction on the test data and then visualize one of the reconstructed version of that test data. Also, visualize the same test data before reconstruction using Matplotlib
 
 
-Solution:
+# Solution:
 
 ![](https://user-images.githubusercontent.com/77909873/116769297-a52d8580-aa58-11eb-8846-183c1e0ae329.PNG)
 
@@ -79,8 +79,8 @@ Output:
 
 
 
-3. Repeat the question 2 on the denoisening autoencoder
-Solution:
+# 3. Repeat question 2 on the denoisening autoencoder
+# Solution:
 
 
 
@@ -126,8 +126,8 @@ Solution:
 
 
 
-4. plot loss and accuracy using the history object
-Solution:
+# 4. plot loss and accuracy using the history object
+# Solution:
 
 
 ![](https://user-images.githubusercontent.com/77909873/116769435-bc20a780-aa59-11eb-99bf-dacd5dfb8d9f.PNG)
