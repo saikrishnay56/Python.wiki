@@ -1,4 +1,4 @@
-# 1. Add one more hidden layer to autoencoder
+# 1. Add one more hidden layer to the autoencoder
 
 
 
@@ -7,7 +7,7 @@ Solution: Here, I've added a secret layer that helps in diminishing misfortunes 
 
 
 
-Here I have Imported the libraries& Loaded the data
+Here I have Imported the libraries& Loaded the information and after that form, the model Passed the information to the Autoencoder model and discovered precision and misfortune, and added callback. what's more, Predicted one picture and could see the haze on the anticipated picture. Plotted approximately a couple of pictures utilizing the model.
 
 
 
