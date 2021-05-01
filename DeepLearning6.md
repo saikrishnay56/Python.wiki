@@ -210,4 +210,4 @@ Output:
 
 
 
-Conculsion:
+Conclusion: In this ICP I found out about the utilization of autoencoders for decreasing the measurements and denoising autoencoders, plotted the information, and model misfortune and exactness.
