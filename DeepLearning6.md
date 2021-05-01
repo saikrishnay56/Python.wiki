@@ -210,4 +210,26 @@ Output:
 
 
 
+# Accuracy: 
+
+
+
+![](https://user-images.githubusercontent.com/77909873/116769565-be373600-aa5a-11eb-8156-158791bf07e6.png)
+
+
+
+
+
+# Loss: 
+
+
+![](https://user-images.githubusercontent.com/77909873/116769566-be373600-aa5a-11eb-92c7-4b1013476437.png)
+
+
+
+
+
+
+
+
 Conclusion: In this ICP I found out about the utilization of autoencoders for decreasing the measurements and denoising autoencoders, plotted the information, and model misfortune and exactness.
